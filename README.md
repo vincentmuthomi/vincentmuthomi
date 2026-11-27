@@ -25,7 +25,16 @@ at some point, but I'm arguably still a noob in it owing to the shift to React N
 ## Cloud Services
 - Nginx
 - Linux
+- AWS, and other cloud platforms
+- Kubernetes, Docker containers etc
 - Profiling Tools - Autocannon, Pm2
+
+## Networking
+- Efficient Network Routing
+- Radius, PPPoE, DHCP
+- GNS3 - Network Topology Simulator
+- Microtik Management Services
+- Router Firmware analysis - (unencrypted, also encrypted in some few cases)
 
 ## Engineering
 I'm a 2026 Bsc. Mechatronic Engineering graduate at Jomo Kenyatta University of Agriculture and Technology
@@ -36,6 +45,6 @@ I'm a 2026 Bsc. Mechatronic Engineering graduate at Jomo Kenyatta University of 
 - Programmable Logic Controller Programming, HMI integration, and Simulation   - (TIA Portal, WinCC, FactoryIO, EPLAN Electric)
 - Computer Aided Design, Computer Aided Manufacturing (CAD/CAM) - (Autodesk Inventor)
 - Embedded systems (Microcontrollers) - (ESP32, Arduino, STM32) 
-- Communication protocols (MODBUS TCP, MODBUS RTU, UART Serial Interfaces, SPI, I2C)
+- Communication protocols (MODBUS TCP, MODBUS RTU, PROFINET, UART Serial Interfaces, SPI, I2C)
 
     
